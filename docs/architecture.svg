@@ -1,15 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430">
-<rect width="1100" height="430" rx="22" fill="#f5f7fb"/>
-<text x="55" y="55" font-family="Arial" font-size="27" font-weight="bold" fill="#172b4d">AstraTest AI — starter architecture</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450">
+<rect width="1100" height="450" rx="22" fill="#f5f7fb"/>
+<text x="55" y="55" font-family="Arial" font-size="27" font-weight="bold" fill="#203b54">Resume &amp; Job Intelligence — starter architecture</text>
 <g font-family="Arial" text-anchor="middle">
-<rect x="55" y="130" width="220" height="125" rx="15" fill="#e5edff" stroke="#3159c9" stroke-width="2"/>
-<text x="165" y="178" font-size="20" font-weight="bold" fill="#172b4d">Browser UI</text><text x="165" y="207" font-size="14" fill="#42516b">HTML · CSS · JavaScript</text>
-<rect x="440" y="130" width="220" height="125" rx="15" fill="#e8f7ef" stroke="#25865a" stroke-width="2"/>
-<text x="550" y="178" font-size="20" font-weight="bold" fill="#174d36">FastAPI</text><text x="550" y="207" font-size="14" fill="#42516b">REST API · orchestration</text>
-<rect x="825" y="75" width="220" height="105" rx="15" fill="#fff2df" stroke="#c78326" stroke-width="2"/>
-<text x="935" y="118" font-size="19" font-weight="bold" fill="#75440b">Mock AI provider</text><text x="935" y="145" font-size="14" fill="#725a3d">Deterministic responses</text>
-<rect x="825" y="235" width="220" height="105" rx="15" fill="#f0eaff" stroke="#8057bf" stroke-width="2"/>
-<text x="935" y="278" font-size="19" font-weight="bold" fill="#4c3277">SQLite</text><text x="935" y="305" font-size="14" fill="#625276">Suites · cases · runs</text>
-<path d="M275 192 H430 M660 170 H815 M660 215 H815" stroke="#52647e" stroke-width="3" fill="none"/><path d="M420 182 l10 10 -10 10 M805 160 l10 10 -10 10 M805 205 l10 10 -10 10" stroke="#52647e" stroke-width="3" fill="none"/>
-<text x="550" y="385" font-size="15" fill="#68758a">Evaluator scores each mock response and persists run results</text>
+<rect x="45" y="140" width="205" height="125" rx="15" fill="#e5edff" stroke="#3159c9" stroke-width="2"/>
+<text x="147" y="185" font-size="19" font-weight="bold" fill="#172b4d">Browser UI</text><text x="147" y="214" font-size="14" fill="#42516b">Upload · paste JD</text>
+<rect x="330" y="140" width="205" height="125" rx="15" fill="#e8f7ef" stroke="#25865a" stroke-width="2"/>
+<text x="432" y="185" font-size="19" font-weight="bold" fill="#174d36">FastAPI</text><text x="432" y="214" font-size="14" fill="#42516b">REST endpoints</text>
+<rect x="615" y="80" width="205" height="125" rx="15" fill="#fff2df" stroke="#c78326" stroke-width="2"/>
+<text x="717" y="125" font-size="18" font-weight="bold" fill="#75440b">Text extraction</text><text x="717" y="154" font-size="14" fill="#725a3d">PDF/TXT parsing</text>
+<rect x="615" y="265" width="205" height="125" rx="15" fill="#f0eaff" stroke="#8057bf" stroke-width="2"/>
+<text x="717" y="310" font-size="18" font-weight="bold" fill="#4c3277">Skill analyzer</text><text x="717" y="339" font-size="14" fill="#625276">Keyword baseline</text>
+<rect x="900" y="175" width="160" height="125" rx="15" fill="#e9f2f7" stroke="#39758d" stroke-width="2"/>
+<text x="980" y="220" font-size="18" font-weight="bold" fill="#21485a">SQLite</text><text x="980" y="249" font-size="14" fill="#42516b">Resume · jobs · matches</text>
+<path d="M250 202 H320 M535 180 H605 M535 225 H605 M820 145 H890 M820 325 H890" stroke="#52647e" stroke-width="3" fill="none"/>
+<path d="M310 192 l10 10 -10 10 M595 170 l10 10 -10 10 M595 215 l10 10 -10 10 M880 135 l10 10 -10 10 M880 315 l10 10 -10 10" stroke="#52647e" stroke-width="3" fill="none"/>
+<text x="550" y="425" font-size="14" fill="#68758a">Current prototype uses rule-based recommendations; LLM integration is a future milestone</text>
 </g></svg>
